@@ -1,0 +1,28 @@
+spring:
+  application:
+    name: ms-word-counter
+
+  kafka:
+    bootstrap-servers: localhost:9092
+    consumer:
+      group-id: my-group
+    producer:
+      key-serializer: org.apache.kafka.common.serialization.StringSerializer
+      value-serializer: com.lanit.edp.wordcounter.serializer.CustomSerializer
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/word_counter
+    username: postgres
+    password: postgres
+    driver-class-name: org.postgresql.Driver
+
+  liquibase:
+    enabled: false
+    change-log: classpath:db.changelog-master.xml
+
+server.port: 8082
+
+app:
+  kafka:
+    topic:
+      wordCounterRequest: word-counter.request

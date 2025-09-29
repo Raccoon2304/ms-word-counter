@@ -1,0 +1,33 @@
+<databaseChangeLog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+    xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog
+                        http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-3.4.xsd">
+
+    <changeSet id="insert-default-data" author="anton_belousov">
+        <insert tableName="phrase">
+            <column name="sys_create_date" valueComputed="CURRENT_TIMESTAMP"/>
+            <column name="text" value="Когда дождь стучит по стеклу, мысли становятся чище"/>
+        </insert>
+
+        <insert tableName="phrase">
+            <column name="sys_create_date" valueComputed="CURRENT_TIMESTAMP"/>
+            <column name="text" value="За горизонтом всегда скрывается новая возможность"/>
+        </insert>
+
+        <insert tableName="phrase">
+            <column name="sys_create_date" valueComputed="CURRENT_TIMESTAMP"/>
+            <column name="text" value="Путешествие длиной в тысячу миль начинается с одного шага"/>
+        </insert>
+
+        <insert tableName="phrase">
+            <column name="sys_create_date" valueComputed="CURRENT_TIMESTAMP"/>
+            <column name="text" value="В тишине можно услышать самые важные слова"/>
+        </insert>
+
+        <insert tableName="phrase">
+            <column name="sys_create_date" valueComputed="CURRENT_TIMESTAMP"/>
+            <column name="text" value="Каждое утро — это новая страница в книге жизни"/>
+        </insert>
+    </changeSet>
+    
+</databaseChangeLog>
