@@ -9,6 +9,8 @@ spring:
     producer:
       key-serializer: org.apache.kafka.common.serialization.StringSerializer
       value-serializer: com.lanit.edp.wordcounter.serializer.CustomSerializer
+      #Определение размера передаваемых сообщений через Apache Kafka и Spring
+      max.request.size: 1048576
 
   datasource:
     url: jdbc:postgresql://localhost:5432/word_counter
